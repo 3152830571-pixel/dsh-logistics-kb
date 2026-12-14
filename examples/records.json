@@ -1,0 +1,63 @@
+[
+  {
+    "id": "https://example.org/notes/internship",
+    "title": "物流实习生如何读懂岗位要求",
+    "platform": "other",
+    "url": "https://example.org/notes/internship",
+    "author": "示例讲师",
+    "published": "2026-01-08",
+    "duration_seconds": 334.189,
+    "kind": "experience",
+    "roles": [
+      "供应链",
+      "物流管理"
+    ],
+    "skills": [
+      "JD 拆解",
+      "简历"
+    ],
+    "summary": "讲师用一份虚构的岗位说明，演示如何整理工作内容和任职条件。",
+    "points": [
+      {
+        "t": 66.8,
+        "text": "先区分必备条件与加分项。"
+      },
+      {
+        "t": 200.5,
+        "text": "把 JD 内容拆成任务、技能和能证明经历的项目。"
+      }
+    ],
+    "confidence": "author-claim",
+    "sources": [
+      "frames",
+      "transcript"
+    ],
+    "collected_at": "2026-01-10"
+  },
+  {
+    "id": "https://example.org/notes/planning",
+    "title": "供应链计划与生产计划的区别",
+    "platform": "other",
+    "url": "https://example.org/notes/planning",
+    "kind": "industry",
+    "roles": [
+      "供应链计划",
+      "生产计划"
+    ],
+    "skills": [
+      "需求预测",
+      "排产"
+    ],
+    "summary": "示例工厂先按需求预测分配库存，再按车间产能安排生产。",
+    "points": [
+      {
+        "text": "供应链计划关注需求与库存，生产计划还要考虑设备和班次。"
+      }
+    ],
+    "confidence": "mixed",
+    "sources": [
+      "article text"
+    ],
+    "collected_at": "2026-01-11"
+  }
+]

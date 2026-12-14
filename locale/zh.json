@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "物流求职知识库",
+    "description": "把看过的视频和文章整理成本地知识库：kb_add 入库、kb_search 检索、kb_stats 看库况，回答时能带出处。数据固定存放在插件目录下的 知识库\\职业。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Logistics job-hunting knowledge base",
+    "description": "Keeps collected videos and articles in a local library: kb_add stores one item, kb_search finds it, kb_stats reports what the library holds. Answers can cite the original links.",
+    "detail": "docs/DETAIL.md"
+  }
+}

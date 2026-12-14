@@ -1,0 +1,25 @@
+# Runtime records, generated indexes, personal notes and local video workspaces
+/知识库/
+*.jsonl
+*.jsonl.tmp
+.asr/
+.dsh-video-vision/
+*.onnx
+*.pcm
+*.wav
+*.m4a
+*.mp4
+*.srt
+*.vtt
+*.stdout
+*.stderr
+
+# Local environment and package artifacts
+node_modules/
+.env
+.env.*
+*.log
+*.tgz
+*.zip
+.DS_Store
+Thumbs.db

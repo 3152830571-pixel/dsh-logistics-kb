@@ -1,0 +1,30 @@
+{
+  "name": "dsh-logistics-kb",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local knowledge base for logistics and supply-chain job hunting notes.",
+  "scripts": {
+    "demo": "node examples/demo.mjs",
+    "test": "node test/smoke.mjs && node test/plugin.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
